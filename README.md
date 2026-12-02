@@ -1,105 +1,50 @@
-<!-- Title -->
-<h1 align="center">👋 Hi, I'm TONTSA APALA</h1>
-<h3 align="center">🚀 Embedded Software Developer | MCU & Protocol Passionate</h3>
+<h1 align="center">Tontsa Apala</h1>
 
 <p align="center">
-  <a href="mailto:frankapala75@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://www.linkedin.com/in/tontsa" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+  <strong>Embedded Software Engineer</strong><br>
+  Firmware · Automotive Diagnostics · Embedded Linux
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/tontsa"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
+  <a href="mailto:frankapala75@gmail.com"><img alt="Contact by email" src="https://img.shields.io/badge/Email-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+  <a href="https://www.linkedin.com/company/ta-embedded/"><img alt="Follow TA Embedded" src="https://img.shields.io/badge/TA%20Embedded-0F766E?style=for-the-badge"></a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I’m an **Embedded Software Engineer** who loves **low-level development** and the **coding technologies that power every electronic device in existence today**, from smart sensors to automotive ECUs.
+I’m an **embedded software engineer** based in **Toulouse, France** 🛰️. I earned my engineering degree in **Computer Engineering** from **UTBM**, where I specialized in **Robotics and Embedded Systems**.
 
-I have a passion for designing **robust**, **real-time**, and **hardware-close systems** that demand precision, performance, and reliability.
+I enjoy **low-level development**, from bringing up a sensor to writing real-time firmware for an automotive ECU. I like working close to the hardware, where timing, memory, and reliability shape the code I write.
 
-🔍 I specialize in:
-- Real-Time Operating Systems (RTOS): **FreeRTOS**, bare-metal, deterministic task scheduling  
-- MCU Firmware Development on **STM32**, **dsPIC**, **ESP32**, **PIC**, **Raspberry Pi**  
-- Communication stacks: **CAN**, **UART**, **SPI**, **I²C**  
-- Performance-focused, fault-tolerant code in **C**, **C++**, and **Python**  
-- Safety-critical systems with a focus on **efficiency**, **memory optimization**, and **reliability**
+I’m also studying **systems engineering at ISAE-SUPAERO**, where I’m learning to apply requirements engineering, functional analysis, and model-based systems engineering (MBSE). I want to connect **what the system needs to do** with **how the firmware makes it happen**, all the way down to the register level.
 
-💡 I’m also the **Creator of [TA Embedded](https://www.linkedin.com/company/ta-embedded/)** , a growing community dedicated to **empowering embedded engineers** through hands-on insights, project showcases, and real-world knowledge sharing.
+## Featured Projects
 
-📚 I build systems where **hardware meets precision software** , delivering **firmware that just works**.
+### Automotive diagnostics and firmware updates · dsPIC33CK
 
----
+Built an automotive bootloader at **EFI Automotive** to update ECU firmware over CAN using UDS and ISO-TP. Worked on diagnostic sessions, firmware transfer, and partition switching. In the FreeRTOS application, a queue passed CAN frames from the interrupt handler to the diagnostic task.
 
-## 💼 Tech Toolbox
+`C` · `dsPIC33CK` · `FreeRTOS` · `CAN` · `ISO-TP` · `UDS`
 
-### 📌 Languages & Scripting
-[![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
-[![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
-[![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=yellow)](https://www.python.org/)
+### Embedded Linux boot chain · Raspberry Pi 4
 
-### 📌 RTOS & Toolchains
-[![FreeRTOS](https://img.shields.io/badge/FreeRTOS-006400?style=for-the-badge&logo=freertos&logoColor=white)](https://www.freertos.org/)
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![Linker Script](https://img.shields.io/badge/Linker%20Script-LD-blue?style=for-the-badge)](https://sourceware.org/binutils/docs/ld/)
-[![Makefile](https://img.shields.io/badge/Makefile-GNU-lightgrey?style=for-the-badge)](https://www.gnu.org/software/make/)
+Set up a Raspberry Pi 4 to boot through **Trusted Firmware-A and U-Boot** into an AArch64 Linux kernel. Built a GCC/musl cross-toolchain with Crosstool-NG and worked with device trees, BusyBox, initramfs, and an NFS root filesystem.
 
-### 📌 Microcontrollers & Platforms
-[![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=STMicroelectronics&logoColor=white)](https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html)
-[![ESP32](https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white)](https://www.espressif.com/en/products/socs/esp32)
-[![PIC](https://img.shields.io/badge/PIC-000000?style=for-the-badge&logo=microchip&logoColor=white)](https://www.microchip.com/en-us/products/microcontrollers-and-microprocessors/8-bit-mcus/pic-mcus)
-[![dsPIC](https://img.shields.io/badge/dsPIC-MCU-blue?style=for-the-badge)](https://www.microchip.com/en-us/products/microcontrollers-and-microprocessors/16-bit-mcus/dspic-digital-signal-controllers)
-[![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberry-pi&logoColor=white)](https://www.raspberrypi.com/)
+`AArch64` · `Linux` · `TF-A` · `U-Boot` · `Crosstool-NG` · `BusyBox`
 
-### 📌 Communication Protocols
-[![CAN](https://img.shields.io/badge/CAN_Bus-grey?style=for-the-badge)](https://www.ni.com/en-us/innovations/can.html)
-[![LIN](https://img.shields.io/badge/LIN-Bus-blue?style=for-the-badge)](https://www.cs-group.de/en/portfolio/automotive/lin/)
-[![UART](https://img.shields.io/badge/UART-00427E?style=for-the-badge)](https://learn.sparkfun.com/tutorials/serial-communication/all)
-[![I2C](https://img.shields.io/badge/I2C-3C873A?style=for-the-badge)](https://www.i2c-bus.org/)
-[![SPI](https://img.shields.io/badge/SPI-F48C06?style=for-the-badge)](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface)
+## Technical Toolbox
 
-### 📌 IDEs & Debugging Tools
-[![MPLAB X](https://img.shields.io/badge/MPLAB_X-CC0000?style=for-the-badge&logo=microchip&logoColor=white)](https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide)
-[![STM32CubeIDE](https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge&logo=STMicroelectronics&logoColor=white)](https://www.st.com/en/development-tools/stm32cubeide.html)
-[![PlatformIO](https://img.shields.io/badge/PlatformIO-FF6600?style=for-the-badge&logo=platformio&logoColor=white)](https://platformio.org/)
-[![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com/)
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | C · C++ · Python |
+| **Firmware** | Bare metal · FreeRTOS · Linker scripts · Watchdogs |
+| **Platforms** | STM32 · dsPIC33CK · PIC · ESP32 · Raspberry Pi |
+| **Interfaces and protocols** | CAN · ISO-TP · UDS · LIN · UART · SPI · I²C |
+| **Build and development** | Git · GNU Make · MPLAB X · XC16 · STM32CubeIDE · PlatformIO · VS Code |
 
----
+## TA Embedded
 
-## 🚀 Featured Projects
-
-> 🛠 *More to come soon — ask me about my real-time CAN stack, diagnostic UDS protocol, or bootloader partitioning system.*
-
-- **🔧 FreeRTOS + CAN + UDS on dsPIC** — Real-time diagnostic system with service 0x2E, watchdog, and session handling  
-
-➡️ *Want detailed project READMEs or repo access? Let’s connect!*
-
----
-
-## 📊 GitHub Insights
-
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=FrankApala&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FrankApala&layout=compact&theme=tokyonight&hide_border=true" />
-    </td>
-  </tr>
-</table>
-
----
-
-## 🧠 Quote That Drives Me
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-</p>
-
----
-
-[![](https://visitcount.itsvg.in/api?id=FrankApala&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Made with 🧠 and 🔧 by Tontsa Apala | Creator of TA Embedded | Designed for Big Tech impact -->
+I founded **[TA Embedded](https://www.linkedin.com/company/ta-embedded/)** to share hands-on projects and practical lessons in firmware, microcontrollers, and embedded systems.
