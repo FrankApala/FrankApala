@@ -52,17 +52,6 @@ I design **robust, real-time, hardware-close systems** where precision, performa
 
 ---
 
-## 🎓 Education & experience
-
-| | |
-|---|---|
-| **2025 → now** · Advanced Master in Systems Engineering | **ISAE-SUPAERO**, Toulouse 🇫🇷 |
-| **2025** · Engineering degree (Bac+5), Computer Engineering: Robotics & Embedded Systems | **UTBM**, France 🇫🇷 |
-| **Oct 2024 → Mar 2025** · ERASMUS exchange semester | **RPTU Kaiserslautern**, Germany 🇩🇪 |
-| **Founder** · Embedded systems education & content platform | **[TA Embedded](https://ta-embedded.com)** |
-
----
-
 ## 🧰 Tech stack
 
 <table>
